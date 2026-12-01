@@ -1,0 +1,39 @@
+/* Neon Surge — page chrome around the canvas. The game itself is drawn
+   on the canvas; this only centres it on a dark page. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04020a;
+  color: #eaf6ff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+}
+
+#game {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border: 2px solid #2a1d5e;
+  border-radius: 10px;
+  background: #070312;
+  box-shadow: 0 0 42px rgba(94, 242, 255, 0.14), 0 0 90px rgba(196, 77, 255, 0.10);
+  cursor: crosshair;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: #8fa3c8;
+  letter-spacing: 0.02em;
+}
